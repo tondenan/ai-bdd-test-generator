@@ -1,0 +1,15 @@
+{
+  "name": "ai-bdd-playwright-cucumber",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require features/**/*.ts --publish-quiet",
+    "e2e": "npm run test"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.1.0",
+    "@playwright/test": "^1.46.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
